@@ -1,0 +1,2927 @@
+{
+  "mod_elements": [
+    {
+      "name": "Menu",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "menu",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/Menu.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "NewSky",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "new_sky",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/NewSky.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "NewSkyAdd",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "new_sky_add",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/NewSkyAdd.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "NewSkyDay",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "new_sky_day",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/NewSkyDay.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Dialog",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "dialog",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/Dialog.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "By",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "by",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/client/screens/ByOverlay.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "IfRussian",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "if_russian",
+      "metadata": {
+        "dependencies": [],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/deskped/overped/procedures/IfRussianProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "IfEnglish",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "if_english",
+      "metadata": {
+        "dependencies": [],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/deskped/overped/procedures/IfEnglishProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "BrokenClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "broken_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/broken_clock.json",
+          "src/main/java/deskped/overped/item/BrokenClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "OverPED",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "over_ped",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "PlayerInventoryOpen",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_inventory_open",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/PlayerInventoryOpenProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Inventory",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inventory",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/client/gui/InventoryScreen.java",
+          "src/main/java/deskped/overped/world/inventory/InventoryMenu.java",
+          "src/main/java/deskped/overped/network/InventoryButtonMessage.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "NoInventorySlots",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "no_inventory_slots",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/NoInventorySlots.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Openinv",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "openinv",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/command/OpeninvCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Overpedinventory",
+      "type": "gamerule",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overpedinventory",
+      "metadata": {
+        "type": "logic",
+        "files": []
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "InventoryOpenWarning",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inventory_open_warning",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/InventoryOpenWarningProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Warning",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "warning",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/world/inventory/WarningMenu.java",
+          "src/main/java/deskped/overped/client/gui/WarningScreen.java",
+          "src/main/java/deskped/overped/network/WarningButtonMessage.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "OkWarning",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ok_warning",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/OkWarningProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Kuwand",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kuwand",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/KuwandItem.java",
+          "src/main/resources/assets/overped/models/item/kuwand.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "KuwandPKM",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kuwand_pkm",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/KuwandPKMProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "WhyInventoryUslovie",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "why_inventory_uslovie",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/deskped/overped/procedures/WhyInventoryUslovieProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Whyclockbutton",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "whyclockbutton",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/WhyclockbuttonProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "IntroCommand",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "intro_command",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/IntroCommand.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "AlarmClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alarm_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/AlarmClockItem.java",
+          "src/main/resources/assets/overped/models/item/alarm_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "OldClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "old_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/OldClockItem.java",
+          "src/main/resources/assets/overped/models/item/old_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Hourglass",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hourglass",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/hourglass.json",
+          "src/main/java/deskped/overped/item/HourglassItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "ChildhoodClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "childhood_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/childhood_clock.json",
+          "src/main/java/deskped/overped/item/ChildhoodClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "GlassClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glass_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/glass_clock.json",
+          "src/main/java/deskped/overped/item/GlassClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "ResidenceClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "residence_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/ResidenceClockItem.java",
+          "src/main/resources/assets/overped/models/item/residence_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "FallClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fall_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/fall_clock.json",
+          "src/main/java/deskped/overped/item/FallClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Sundial",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sundial",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/SundialItem.java",
+          "src/main/resources/assets/overped/models/item/sundial.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "ChessClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chess_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/ChessClockItem.java",
+          "src/main/resources/assets/overped/models/item/chess_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "DontForgetClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dont_forget_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/dont_forget_clock.json",
+          "src/main/java/deskped/overped/item/DontForgetClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Wristwatch",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wristwatch",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/wristwatch.json",
+          "src/main/java/deskped/overped/item/WristwatchItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "PaperClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paper_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/paper_clock.json",
+          "src/main/java/deskped/overped/item/PaperClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Stopwatch",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stopwatch",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/StopwatchItem.java",
+          "src/main/resources/assets/overped/models/item/stopwatch.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Meter",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "meter",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/MeterItem.java",
+          "src/main/resources/assets/overped/models/item/meter.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "HolographicClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "holographic_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/holographic_clock.json",
+          "src/main/java/deskped/overped/item/HolographicClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "OKClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ok_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/OKClockItem.java",
+          "src/main/resources/assets/overped/models/item/ok_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "CompassClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "compass_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/compass_clock.json",
+          "src/main/java/deskped/overped/item/CompassClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "TotemClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "totem_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/totem_clock.json",
+          "src/main/java/deskped/overped/item/TotemClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "DemonicClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "demonic_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/DemonicClockItem.java",
+          "src/main/resources/assets/overped/models/item/demonic_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "CraneScales",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crane_scales",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/crane_scales.json",
+          "src/main/java/deskped/overped/item/CraneScalesItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Sensor",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sensor",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/SensorItem.java",
+          "src/main/resources/assets/overped/models/item/sensor.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "DigitalClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "digital_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/DigitalClockItem.java",
+          "src/main/resources/assets/overped/models/item/digital_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "ShipClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ship_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/ShipClockItem.java",
+          "src/main/resources/assets/overped/models/item/ship_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Anemometer",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "anemometer",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/anemometer.json",
+          "src/main/java/deskped/overped/item/AnemometerItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "AttitudeIndicator",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "attitude_indicator",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/AttitudeIndicatorItem.java",
+          "src/main/resources/assets/overped/models/item/attitude_indicator.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "WallClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wall_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/wall_clock.json",
+          "src/main/java/deskped/overped/item/WallClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "ItsTimeToHaveSomeClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "its_time_to_have_some_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/its_time_to_have_some_clock.json",
+          "src/main/java/deskped/overped/item/ItsTimeToHaveSomeClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "ClockOfSevenCurses",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "clock_of_seven_curses",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/ClockOfSevenCursesItem.java",
+          "src/main/resources/assets/overped/models/item/clock_of_seven_curses.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "AquaClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aqua_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/AquaClockItem.java",
+          "src/main/resources/assets/overped/models/item/aqua_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "SunOnAStickWithClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sun_on_a_stick_with_clock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/sun_on_a_stick_with_clock.json",
+          "src/main/java/deskped/overped/item/SunOnAStickWithClockItem.java"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "AngelClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "angel_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/AngelClockItem.java",
+          "src/main/resources/assets/overped/models/item/angel_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "Radio",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radio",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/RadioItem.java",
+          "src/main/resources/assets/overped/models/item/radio.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "ScrollClock",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scroll_clock",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/ScrollClockItem.java",
+          "src/main/resources/assets/overped/models/item/scroll_clock.json"
+        ]
+      },
+      "path": "~/Clocks"
+    },
+    {
+      "name": "InventoryMusic",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inventory_music",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/InventoryMusicProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "DeleteInventory",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "delete_inventory",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/DeleteInventoryProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "OpenQuests",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "open_quests",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/OpenQuestsProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ClockPartsShowTime",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "clock_parts_show_time",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/deskped/overped/procedures/ClockPartsShowTimeProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ClockParts",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "clock_parts",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/clock_parts.json",
+          "src/main/java/deskped/overped/item/ClockPartsItem.java"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "Transistor",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transistor",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/TransistorItem.java",
+          "src/main/resources/assets/overped/models/item/transistor.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "TransistorFunction",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "transistor_function",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/deskped/overped/procedures/TransistorFunctionProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ElectronicCalculator",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electronic_calculator",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/ElectronicCalculatorItem.java",
+          "src/main/resources/assets/overped/models/item/electronic_calculator.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "OpenCalculator",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "open_calculator",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/OpenCalculatorProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "PartsClocks",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "parts_clocks",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/parts_clocks.json",
+          "src/main/resources/data/overped/recipes/parts_clocks.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv1",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_1.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_1.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_2.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_2.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv3",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_3.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_3.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv4",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_4.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_4.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv5",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_5.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_5.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv6",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_6",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_6.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_6.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv7",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_7",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_7.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_7.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv8",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_8.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_8.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv9",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_9",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_9.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_9.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv10",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_10",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_10.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_10.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv11",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_11",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_11.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_11.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv12",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_12",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_12.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_12.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv13",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_13",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_13.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_13.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv14",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_14.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_14.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv15",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_15",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_15.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_15.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv16",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_16",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_16.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_16.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv17",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_17",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_17.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_17.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv18",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_18",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_18.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_18.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv19",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_19",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_19.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_19.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv20",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_20",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_20.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_20.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv21",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_21",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_21.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_21.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv22",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_22",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_22.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_22.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv23",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_23",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_23.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_23.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv24",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_24",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_24.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_24.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv25",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_25",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_25.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_25.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv26",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_26",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_26.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_26.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv27",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_27",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_27.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_27.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv28",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_28",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_28.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_28.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv29",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_29",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_29.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_29.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv30",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_30",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_30.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_30.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv31",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_31",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_31.json",
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_31.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv32",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_32",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_32.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_32.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "ToPartsClocksv33",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "to_parts_clocksv_33",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/to_parts_clocksv_33.json",
+          "src/main/resources/data/overped/recipes/to_parts_clocksv_33.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Overidium",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overidium",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/OveridiumItem.java",
+          "src/main/resources/assets/overped/models/item/overidium.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "OveridiumBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overidium_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/overidium_block.json",
+          "src/main/resources/data/overped/loot_tables/blocks/overidium_block.json",
+          "src/main/java/deskped/overped/block/OveridiumBlockBlock.java",
+          "src/main/resources/assets/overped/models/block/overidium_block.json",
+          "src/main/resources/assets/overped/blockstates/overidium_block.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "VolcanicBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "volcanic_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/volcanic_block.json",
+          "src/main/resources/assets/overped/models/block/volcanic_block.json",
+          "src/main/java/deskped/overped/block/VolcanicBlockBlock.java",
+          "src/main/resources/assets/overped/blockstates/volcanic_block.json",
+          "src/main/resources/data/overped/loot_tables/blocks/volcanic_block.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "OpenCode",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "open_code",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/OpenCodeProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "VolcanicBlockIf",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "volcanic_block_if",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/VolcanicBlockIfProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "VolcanicBlockTik",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "volcanic_block_tik",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/VolcanicBlockTikProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "TransistorCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transistor_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/transistor_craft.json",
+          "src/main/resources/data/overped/advancements/recipes/transistor_craft.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "CalculatorCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "calculator_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/calculator_craft.json",
+          "src/main/resources/data/overped/advancements/recipes/calculator_craft.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "PrintedCircuitBoard",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "printed_circuit_board",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/overped/models/item/printed_circuit_board.json",
+          "src/main/java/deskped/overped/item/PrintedCircuitBoardItem.java"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "PlateCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plate_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/advancements/recipes/plate_craft.json",
+          "src/main/resources/data/overped/recipes/plate_craft.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "OveridiumBlockToOveridium",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overidium_block_to_overidium",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/overidium_block_to_overidium.json",
+          "src/main/resources/data/overped/advancements/recipes/overidium_block_to_overidium.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "OveridiumToOveridiumBlock",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overidium_to_overidium_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/overidium_to_overidium_block.json",
+          "src/main/resources/data/overped/advancements/recipes/overidium_to_overidium_block.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "AdvancedClockCircuit",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "advanced_clock_circuit",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/AdvancedClockCircuitItem.java",
+          "src/main/resources/assets/overped/models/item/advanced_clock_circuit.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "WTFCalculatorCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wtf_calculator_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/wtf_calculator_craft.json",
+          "src/main/resources/data/overped/advancements/recipes/wtf_calculator_craft.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "StorageModule",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "storage_module",
+      "metadata": {
+        "files": [
+          "src/main/java/deskped/overped/item/StorageModuleItem.java",
+          "src/main/resources/assets/overped/models/item/storage_module.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "OpenEnderChest",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "open_ender_chest",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/deskped/overped/procedures/OpenEnderChestProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "CraftModuleEnder",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_module_ender",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/overped/recipes/craft_module_ender.json",
+          "src/main/resources/data/overped/advancements/recipes/craft_module_ender.json"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "IfModuleHere",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "if_module_here",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/IfModuleHereProcedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    },
+    {
+      "name": "Call911",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "call_911",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/deskped/overped/procedures/Call911Procedure.java"
+        ]
+      },
+      "path": "~/FIles"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "logic",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "false"
+    }
+  ],
+  "sound_elements": [
+    {
+      "name": "pickupthephone",
+      "files": [
+        "pickupthephone"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "menu",
+      "files": [
+        "menu"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_begin",
+      "files": [
+        "music_begin"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "typing",
+      "files": [
+        "typing"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "player_close_inventory",
+      "files": [
+        "close_inventory"
+      ],
+      "category": "ui",
+      "subtitle": ""
+    },
+    {
+      "name": "player_open_inventory",
+      "files": [
+        "open_inventory"
+      ],
+      "category": "ui",
+      "subtitle": ""
+    },
+    {
+      "name": "player_in_inventory",
+      "files": [
+        "music_inventory"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "player_open_quest",
+      "files": [
+        "open_quest"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "secretultrasuperpuperargcodeforyou",
+      "files": [
+        "2812"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "killyourself",
+      "files": [
+        "killyourself"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "onetwothree",
+      "files": [
+        "onetwothree"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_boss_epic",
+      "files": [
+        "music_boss_epic"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_boss_rock",
+      "files": [
+        "music_boss_rock"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_boss_speed",
+      "files": [
+        "music_boss_speed"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_boss_staycalm",
+      "files": [
+        "music_boss_staycalm"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_miniboss_doubleside",
+      "files": [
+        "music_miniboss_doubleside"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_orhestra_myholdworld",
+      "files": [
+        "music_orhestra_myholdworld"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_ost_credits_itsworldnotmine",
+      "files": [
+        "music_ost_credits_itsworldnotmine"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_ost_hittheroadjack",
+      "files": [
+        "music_ost_hittheroadjack"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_ost_imalonewithphone",
+      "files": [
+        "music_ost_imalonewithphone"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_ost_parade",
+      "files": [
+        "music_ost_parade"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_ost_stuckinthesystem",
+      "files": [
+        "music_ost_stuckinthesystem"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_theme_bdmine",
+      "files": [
+        "music_theme_bdmine"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "music_theme_tihonanderiston",
+      "files": [
+        "music_theme_tihonanderiston"
+      ],
+      "category": "master",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {
+    "ITEMS:minecraft:piglin_loved": [
+      "~CUSTOM:PrintedCircuitBoard"
+    ]
+  },
+  "tab_element_order": {
+    "CUSTOM:OverPED": [
+      "VolcanicBlock",
+      "OveridiumBlock",
+      "Overidium",
+      "ClockParts",
+      "Transistor",
+      "PrintedCircuitBoard",
+      "ElectronicCalculator",
+      "AdvancedClockCircuit",
+      "StorageModule",
+      "AlarmClock",
+      "OldClock",
+      "Hourglass",
+      "ChildhoodClock",
+      "GlassClock",
+      "ResidenceClock",
+      "FallClock",
+      "Sundial",
+      "ChessClock",
+      "DontForgetClock",
+      "Wristwatch",
+      "PaperClock",
+      "Stopwatch",
+      "Meter",
+      "HolographicClock",
+      "OKClock",
+      "CompassClock",
+      "TotemClock",
+      "DemonicClock",
+      "CraneScales",
+      "Sensor",
+      "DigitalClock",
+      "ShipClock",
+      "Anemometer",
+      "AttitudeIndicator",
+      "WallClock",
+      "ItsTimeToHaveSomeClock",
+      "ClockOfSevenCurses",
+      "AquaClock",
+      "SunOnAStickWithClock",
+      "AngelClock",
+      "Radio",
+      "ScrollClock",
+      "Kuwand"
+    ]
+  },
+  "language_map": {
+    "en_us": {
+      "subtitles.pickupthephone": "",
+      "subtitles.menu": "",
+      "gui.overped.by.label_by_kuwma_and_neozz": "by Kuwma and Neozz",
+      "gui.overped.by.label_by_kuwma_and_neozz1": "by Kuwma and Neozz",
+      "gui.overped.by.label_ot_kuzmy_i_nieozza": "От Кузьмы и Неозза",
+      "gui.overped.by.label_ot_kuzmy_i_nieozza1": "От Кузьмы и Неозза",
+      "item.overped.broken_clock": "Broken Clock",
+      "item_group.overped.over_ped": "OverPED",
+      "gamerule.overpedinventory": "Replace inventory?",
+      "gamerule.overpedinventory.description": "Hardcore inventory is enabled instead of the usual one!",
+      "gui.overped.warning.label_these_slots_are_unavailable_for1": "These slots are unavailable for storage",
+      "gui.overped.warning.label_these_ones_are_available": "These ones are available",
+      "gui.overped.warning.label_this_is_a_hardcore_advanced_pla": "This is a hardcore, advanced player inventory",
+      "gui.overped.warning.label_the_overped_custom_inventory_is1": "The OverPED custom inventory is enabled",
+      "gui.overped.warning.label_this_is_a_hardcore_advanced_pla1": "This is a hardcore, advanced player inventory",
+      "gui.overped.warning.label_you_can_also_extract_cold_fusion1": "You can also extract cold fusion from yourself, which will kill you forever",
+      "gui.overped.warning.label_you_have_access_to_only_9_basic": "You have access to only 9 basic slots, no armor, no workbench",
+      "gui.overped.warning.label_the_slots_you_see_in_the_middle": "The slots you see in the middle are for sorting",
+      "gui.overped.warning.label_warning": "Warning!",
+      "gui.overped.warning.label_in_this_inventory_you_can_store": "In this inventory, you can store all 33 relics to activate them",
+      "gui.overped.warning.label_if_you_are_not_comfortable_with": "If you are not comfortable with this level of difficulty, uninstall the OverPED",
+      "gui.overped.warning.button_ok": "ok",
+      "gui.overped.warning.label_the_overped_custom_inventory_is": "The OverPED custom inventory is enabled",
+      "gui.overped.warning.label_these_slots_are_unavailable_for": "These slots are unavailable for storage",
+      "gui.overped.warning.label_these_ones_are_available1": "These ones are available",
+      "gui.overped.warning.label_if_you_are_not_comfortable_with1": "If you are not comfortable with this level of difficulty, uninstall the OverPED",
+      "gui.overped.warning.label_in_this_inventory_you_can_store1": "In this inventory, you can store all 33 relics to activate them",
+      "gui.overped.warning.label_warning1": "Warning!",
+      "gui.overped.warning.label_you_have_access_to_only_9_basic1": "You have access to only 9 basic slots, no armor, no workbench",
+      "gui.overped.warning.label_the_slots_you_see_in_the_middle1": "The slots you see in the middle are for sorting",
+      "gui.overped.warning.label_you_can_also_extract_cold_fusion": "You can also extract cold fusion from yourself, which will kill you forever",
+      "item.overped.kuwand": "Kuwand",
+      "gui.overped.inventory.label_will_give_you_a_boost": "will give you a boost",
+      "gui.overped.inventory.label_empty": "\u003c-",
+      "gui.overped.inventory.label_you_immense_power_if1": "you immense power if",
+      "gui.overped.inventory.label_this_is_a_wormhole1": "This is a wormhole",
+      "gui.overped.inventory.label_will_give_you_a_boost1": "will give you a boost",
+      "gui.overped.inventory.label_you_fill_it_with_a": "you fill it with a",
+      "gui.overped.inventory.label_you_cant_use_your1": "you can\u0027t use your",
+      "gui.overped.inventory.label_you_immense_power_if": "you immense power if",
+      "gui.overped.inventory.label_you_cant_use_your": "you can\u0027t use your",
+      "gui.overped.inventory.label_however_it_can_grant": "However, it can grant",
+      "gui.overped.inventory.label_full_inventory1": "full inventory",
+      "gui.overped.inventory.label_you_fill_it_with_a1": "you fill it with a",
+      "gui.overped.inventory.label_special_clock1": "special clock",
+      "gui.overped.inventory.label_because_of_it1": "Because of it,",
+      "gui.overped.inventory.label_this_is_a_wormhole": "This is a wormhole",
+      "gui.overped.inventory.label_because_of_it": "Because of it,",
+      "gui.overped.inventory.label_empty1": "\u003c-",
+      "gui.overped.inventory.label_special_clock": "special clock",
+      "gui.overped.inventory.label_however_it_can_grant1": "However, it can grant",
+      "gui.overped.inventory.label_each_of_the_clocks1": "Each of the \"clocks\"",
+      "gui.overped.inventory.label_full_inventory": "full inventory",
+      "gui.overped.inventory.label_each_of_the_clocks": "Each of the \"clocks\"",
+      "overped.intro.slide2": "Androids! You have been transported to a new world!",
+      "overped.intro.slide3": "Your task is to colonize this place",
+      "overped.intro.slide4": "The world you\u0027ve entered is numbered OverPED2",
+      "overped.intro.slide5": "Thousands of difficulties will stand in your way",
+      "overped.intro.slide6": "Monsters can break blocks here and construction is underway",
+      "overped.intro.slide7": "Don\u0027t worry! We\u0027ve made you immortal! ",
+      "overped.intro.slide8": "Your pets and you don\u0027t have to worry ",
+      "overped.intro.slide9": "Cold fusion feeds you forever",
+      "overped.intro.slide10": "No intelligent life has been found, don\u0027t look",
+      "overped.intro.slide11": "According to our data, every conceivable apocalypse has occurred here",
+      "overped.intro.slide12": "We are proud of you, symbiotes of machine and human!",
+      "overped.intro.slide13": "See you when we see you!",
+      "overped.intro.play_every_time": "Play intro every time you enter the game?",
+      "overped.intro.dont_show_again": "Don\u0027t show again",
+      "overped.intro.yes": "Yes",
+      "overped.intro.no": "No",
+      "overped.intro.hold_space_to_skip": "Hold Space to Skip",
+      "subtitles.music_begin": "",
+      "subtitles.typing": "",
+      "item.overped.alarm_clock": "Alarm Clock",
+      "item.overped.alarm_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.alarm_clock.description_3": "",
+      "item.overped.alarm_clock.description_5": "§9OverPED",
+      "item.overped.alarm_clock.description_0": "§bRelic",
+      "item.overped.alarm_clock.description_2": "§5Do 100 actions: kill a hostile mob (but only in the Overworld and during daytime)",
+      "item.overped.alarm_clock.description_1": "§dGives you Speed I during daytime, prevents damage less than 2 units during daytime",
+      "item.overped.old_clock.description_5": "§9OverPED",
+      "item.overped.old_clock": "Old Clock",
+      "item.overped.old_clock.description_2": "§5Do 100 actions: increase experience level by 1",
+      "item.overped.old_clock.description_1": "§d+25% experience, healing at the cost of experience (1 experience level \u003d 1 unit)",
+      "item.overped.old_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.old_clock.description_3": "",
+      "item.overped.old_clock.description_0": "§bRelic",
+      "item.overped.hourglass": "Hourglass",
+      "item.overped.hourglass.description_5": "§9OverPED",
+      "item.overped.hourglass.description_3": "",
+      "item.overped.hourglass.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.hourglass.description_1": "§dEffect durations are doubled, regardless of whether they are negative or not",
+      "item.overped.hourglass.description_2": "§5Do 100 actions: drink a potion",
+      "item.overped.hourglass.description_0": "§bRelic",
+      "item.overped.childhood_clock.description_0": "§bRelic",
+      "item.overped.childhood_clock.description_1": "§dHunger depletes more slowly, periodic random positive effects",
+      "item.overped.childhood_clock.description_2": "§5Do 100 actions: feed any animal",
+      "item.overped.childhood_clock.description_3": "",
+      "item.overped.childhood_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.childhood_clock.description_5": "§9OverPED",
+      "item.overped.childhood_clock": "Childhood Clock",
+      "item.overped.glass_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.glass_clock.description_5": "§9OverPED",
+      "item.overped.glass_clock": "Glass Clock",
+      "item.overped.glass_clock.description_2": "§5Do 100 actions: craft a glass block by hand",
+      "item.overped.glass_clock.description_3": "",
+      "item.overped.glass_clock.description_0": "§bRelic",
+      "item.overped.glass_clock.description_1": "§dAbility to see through glass",
+      "item.overped.residence_clock.description_0": "§bRelic",
+      "item.overped.residence_clock.description_1": "§dWhen you are standing on a copper block this gives you Strength 5 and Damage Resistance 3",
+      "item.overped.residence_clock.description_2": "§5Do 100 actions: craft a copper block",
+      "item.overped.residence_clock.description_3": "",
+      "item.overped.residence_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.residence_clock.description_5": "§9OverPED",
+      "item.overped.residence_clock": "Residence Clock",
+      "item.overped.fall_clock": "Fall Clock",
+      "item.overped.fall_clock.description_0": "§bRelic",
+      "item.overped.fall_clock.description_5": "§9OverPED",
+      "item.overped.fall_clock.description_1": "§dRegeneration, slow health recovery",
+      "item.overped.fall_clock.description_2": "§5Do 100 actions: sleep in a bed",
+      "item.overped.fall_clock.description_3": "",
+      "item.overped.fall_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.sundial.description_0": "§bRelic",
+      "item.overped.sundial.description_1": "§dStrength and Regeneration during daytime",
+      "item.overped.sundial.description_2": "§5Do 500 actions: survive a day",
+      "item.overped.sundial": "Sundial",
+      "item.overped.sundial.description_3": "",
+      "item.overped.sundial.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.sundial.description_5": "§9OverPED",
+      "item.overped.chess_clock.description_1": "§dFaster attack cooldown, +10% critical hit chance",
+      "item.overped.chess_clock.description_0": "§bRelic",
+      "item.overped.chess_clock.description_3": "",
+      "item.overped.chess_clock": "Chess Clock",
+      "item.overped.chess_clock.description_2": "§5Do 100 actions: kill a mob without receiving a single point of damage from it",
+      "item.overped.chess_clock.description_5": "§9OverPED",
+      "item.overped.chess_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.dont_forget_clock.description_0": "§bRelic",
+      "item.overped.dont_forget_clock.description_2": "§5Do 100 actions: kill a skeleton",
+      "item.overped.dont_forget_clock.description_1": "§dOnly for big shots",
+      "item.overped.dont_forget_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.dont_forget_clock": "Don\u0027t Forget Clock",
+      "item.overped.dont_forget_clock.description_3": "",
+      "item.overped.dont_forget_clock.description_5": "§9OverPED",
+      "item.overped.wristwatch.description_5": "§9OverPED",
+      "item.overped.wristwatch.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.wristwatch.description_3": "",
+      "item.overped.wristwatch": "Wristwatch",
+      "item.overped.wristwatch.description_2": "§5Do 1 000 actions: run",
+      "item.overped.wristwatch.description_1": "§dConstant Speed I, faster item use",
+      "item.overped.wristwatch.description_0": "§bRelic",
+      "item.overped.paper_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.paper_clock.description_5": "§9OverPED",
+      "item.overped.paper_clock": "Paper Clock",
+      "item.overped.paper_clock.description_2": "§5Do 100 actions: sign 1 written book",
+      "item.overped.paper_clock.description_3": "",
+      "item.overped.paper_clock.description_0": "§bRelic",
+      "item.overped.paper_clock.description_1": "§dHuge bonus to experience gained",
+      "item.overped.stopwatch.description_1": "§d+20% attack speed and faster block mining",
+      "item.overped.stopwatch.description_0": "§bRelic",
+      "item.overped.stopwatch.description_3": "",
+      "item.overped.stopwatch.description_2": "§5Do 1 000 actions: break a block",
+      "item.overped.stopwatch": "Stopwatch",
+      "item.overped.stopwatch.description_5": "§9OverPED",
+      "item.overped.stopwatch.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.meter.description_5": "§9OverPED",
+      "item.overped.meter.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.meter.description_3": "",
+      "item.overped.meter.description_2": "§5Do 100 actions: kill a hostile mob",
+      "item.overped.meter": "Meter",
+      "item.overped.meter.description_1": "§dIf you sneak, the title will display how many hostile mobs you have killed",
+      "item.overped.meter.description_0": "§bRelic",
+      "item.overped.holographic_clock": "Holographic Clock",
+      "item.overped.holographic_clock.description_0": "§bRelic",
+      "item.overped.holographic_clock.description_1": "§dHighlights dropped items within a 30-block radius",
+      "item.overped.holographic_clock.description_2": "§5Do 1 000 actions: pick up any item",
+      "item.overped.holographic_clock.description_3": "",
+      "item.overped.holographic_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.holographic_clock.description_5": "§9OverPED",
+      "item.overped.ok_clock.description_4": "§9OverPED",
+      "item.overped.ok_clock.description_3": "",
+      "item.overped.ok_clock.description_2": "§5Do 1 000 actions: type \"ок\"(ru) or \"Ok\"(en) in chat",
+      "item.overped.ok_clock.description_1": "§dOk.",
+      "item.overped.ok_clock.description_0": "§bRelic",
+      "item.overped.ok_clock": "OK Clock",
+      "item.overped.compass_clock.description_5": "§9OverPED",
+      "item.overped.compass_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.compass_clock.description_3": "",
+      "item.overped.compass_clock": "Compass Clock",
+      "item.overped.compass_clock.description_2": "§5Do 1 000 actions: hit a hostile mob",
+      "item.overped.compass_clock.description_1": "§dIf you sneak over the inventory it will quickly show the coordinates of the nearest hostile mob",
+      "item.overped.compass_clock.description_0": "§bRelic",
+      "item.overped.totem_clock.description_2": "§5Do 100 actions: trade with a villager",
+      "item.overped.totem_clock.description_1": "§dIf you take damage you will receive Regeneration 2",
+      "item.overped.totem_clock.description_0": "§bRelic",
+      "item.overped.totem_clock": "Totem Clock",
+      "item.overped.totem_clock.description_5": "§9OverPED",
+      "item.overped.totem_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.totem_clock.description_3": "",
+      "item.overped.demonic_clock.description_5": "§9OverPED",
+      "item.overped.demonic_clock.description_3": "",
+      "item.overped.demonic_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.demonic_clock.description_1": "§dImmunity to fire and lava",
+      "item.overped.demonic_clock.description_2": "§5Do 100 actions: kill an Ifrit",
+      "item.overped.demonic_clock": "Demonic Clock",
+      "item.overped.demonic_clock.description_0": "§bRelic",
+      "item.overped.crane_scales.description_5": "§9OverPED",
+      "item.overped.crane_scales.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.crane_scales": "Crane Scales",
+      "item.overped.crane_scales.description_3": "",
+      "item.overped.crane_scales.description_2": "§5Do 100 actions: place a minecart",
+      "item.overped.crane_scales.description_1": "§dComplete knockback resistance",
+      "item.overped.crane_scales.description_0": "§bRelic",
+      "item.overped.sensor.description_0": "§bRelic",
+      "item.overped.sensor": "Sensor",
+      "item.overped.sensor.description_5": "§9OverPED",
+      "item.overped.sensor.description_3": "",
+      "item.overped.sensor.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.sensor.description_1": "§dHostile mobs are highlighted within a 20-block radius",
+      "item.overped.sensor.description_2": "§5Do 100 actions: obtain the glowing effect",
+      "item.overped.digital_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.digital_clock.description_5": "§9OverPED",
+      "item.overped.digital_clock.description_0": "§bRelic",
+      "item.overped.digital_clock.description_1": "§dGives Haste and Night Vision if you hold a redstone torch in hand",
+      "item.overped.digital_clock": "Digital Clock",
+      "item.overped.digital_clock.description_2": "§5Do 1 000 actions: place redstone",
+      "item.overped.digital_clock.description_3": "",
+      "item.overped.ship_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.ship_clock.description_5": "§9OverPED",
+      "item.overped.ship_clock.description_2": "§5Do 100 actions: be in a boat",
+      "item.overped.ship_clock.description_3": "",
+      "item.overped.ship_clock": "Ship Clock",
+      "item.overped.ship_clock.description_0": "§bRelic",
+      "item.overped.ship_clock.description_1": "§dSpeeds up boats around you, constant Luck effect",
+      "item.overped.anemometer.description_2": "§5Do 1 000 actions: fall in free fall",
+      "item.overped.anemometer.description_3": "",
+      "item.overped.anemometer.description_0": "§bRelic",
+      "item.overped.anemometer.description_1": "§dReduces fall damage and provides regeneration",
+      "item.overped.anemometer": "Anemometer",
+      "item.overped.anemometer.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.anemometer.description_5": "§9OverPED",
+      "item.overped.attitude_indicator.description_5": "§9OverPED",
+      "item.overped.attitude_indicator.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.attitude_indicator.description_3": "",
+      "item.overped.attitude_indicator.description_2": "§5Do 100 actions: fall onto a block 100 times",
+      "item.overped.attitude_indicator.description_1": "§dNo nausea, no fall damage",
+      "item.overped.attitude_indicator.description_0": "§bRelic",
+      "item.overped.attitude_indicator": "Attitude Indicator",
+      "item.overped.wall_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.wall_clock.description_5": "§9OverPED",
+      "item.overped.wall_clock.description_2": "§5Do 100 actions: successfully repel a village raid (each repelled raid counts as one action)",
+      "item.overped.wall_clock.description_3": "",
+      "item.overped.wall_clock.description_0": "§bRelic",
+      "item.overped.wall_clock.description_1": "§dDeals damage to hostile entities within a 5-block radius of you",
+      "item.overped.wall_clock": "Wall Clock",
+      "item.overped.its_time_to_have_some_clock.description_0": "§bRelic",
+      "item.overped.its_time_to_have_some_clock": "Its Time To Have Some Clock",
+      "item.overped.its_time_to_have_some_clock.description_1": "§dPeriodically gives random strong positive effects",
+      "item.overped.its_time_to_have_some_clock.description_2": "§5Do 100 actions: live a game day (each day counts as one action)",
+      "item.overped.its_time_to_have_some_clock.description_3": "",
+      "item.overped.its_time_to_have_some_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.its_time_to_have_some_clock.description_5": "§9OverPED",
+      "item.overped.clock_of_seven_curses.description_2": "§dSeven curses will fall upon anyone who dares possess it:",
+      "item.overped.clock_of_seven_curses.description_19": "§9OverPED",
+      "item.overped.clock_of_seven_curses.description_1": "",
+      "item.overped.clock_of_seven_curses.description_18": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.clock_of_seven_curses.description_4": "§dNeutral creatures will become aggressive toward you",
+      "item.overped.clock_of_seven_curses": "Clock of Seven Curses",
+      "item.overped.clock_of_seven_curses.description_3": "§dAny damage you receive will be doubled",
+      "item.overped.clock_of_seven_curses.description_15": "",
+      "item.overped.clock_of_seven_curses.description_14": "§dYou will begin to receive unique drops from some creatures",
+      "item.overped.clock_of_seven_curses.description_0": "§bRelic",
+      "item.overped.clock_of_seven_curses.description_17": "",
+      "item.overped.clock_of_seven_curses.description_16": "§5Do: obtain all effects in the game once",
+      "item.overped.clock_of_seven_curses.description_11": "§6+1 §dto Looting level",
+      "item.overped.clock_of_seven_curses.description_10": "§dSeven blessings will be bestowed on anyone who endures:",
+      "item.overped.clock_of_seven_curses.description_13": "§6+300% §dto experience gained",
+      "item.overped.clock_of_seven_curses.description_12": "§6+1 §dto Luck enchantment level",
+      "item.overped.clock_of_seven_curses.description_9": "",
+      "item.overped.clock_of_seven_curses.description_6": "§dMonsters will take §650%§d less damage from you",
+      "item.overped.clock_of_seven_curses.description_5": "§dArmor will be §630%§d less effective",
+      "item.overped.clock_of_seven_curses.description_8": "§dYou will begin to suffer terrible insomnia",
+      "item.overped.clock_of_seven_curses.description_7": "§dOnce set on fire, you will not extinguish without water",
+      "item.overped.aqua_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.aqua_clock.description_5": "§9OverPED",
+      "item.overped.aqua_clock": "Aqua Clock",
+      "item.overped.aqua_clock.description_2": "§5Do 100 actions: defeat a Guardian",
+      "item.overped.aqua_clock.description_3": "",
+      "item.overped.aqua_clock.description_0": "§bRelic",
+      "item.overped.aqua_clock.description_1": "§dUnderwater breathing, night vision underwater, faster swimming",
+      "item.overped.sun_on_a_stick_with_clock": "Sun on a Stick with Clock",
+      "item.overped.sun_on_a_stick_with_clock.description_5": "§9OverPED",
+      "item.overped.sun_on_a_stick_with_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.sun_on_a_stick_with_clock.description_3": "",
+      "item.overped.sun_on_a_stick_with_clock.description_2": "§5Do 100 actions: kill the Wither 100 times",
+      "item.overped.sun_on_a_stick_with_clock.description_1": "§dLight aura, additional fire damage to enemies",
+      "item.overped.sun_on_a_stick_with_clock.description_0": "§bRelic",
+      "item.overped.angel_clock.description_5": "§9OverPED",
+      "item.overped.angel_clock.description_3": "",
+      "item.overped.angel_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.angel_clock": "Angel Clock",
+      "item.overped.angel_clock.description_1": "§dConstant Regeneration and reduced mob aggression",
+      "item.overped.angel_clock.description_2": "§5Do 100 actions: restore a total of 100 health points to yourself",
+      "item.overped.angel_clock.description_0": "§bRelic",
+      "item.overped.radio.description_3": "",
+      "item.overped.radio.description_2": "§5Do: visit every biome (each new biome counts as one action)",
+      "item.overped.radio": "Radio",
+      "item.overped.radio.description_1": "§dWeakens mobs in 12 blocks every 5 seconds; when crouching, gives the coordinates of all players (or spawn if playing single-player) every 10 minutes",
+      "item.overped.radio.description_0": "§bRelic",
+      "item.overped.radio.description_5": "§9OverPED",
+      "item.overped.radio.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.scroll_clock.description_5": "§cAttention, if you die in the void, you will lose not only these, BUT ALL THE HOURS!",
+      "item.overped.scroll_clock": "Scroll Clock",
+      "item.overped.scroll_clock.description_6": "§9OverPED",
+      "item.overped.scroll_clock.description_3": "",
+      "item.overped.scroll_clock.description_4": "§7Place in inventory slots to activate relic abilities",
+      "item.overped.scroll_clock.description_1": "§dNegates void fall damage, temporary immunity to negative effects",
+      "item.overped.scroll_clock.description_2": "§5Do 100 actions: take 100 units of void damage",
+      "item.overped.scroll_clock.description_0": "§bRelic",
+      "subtitles.player_close_inventory": "",
+      "subtitles.player_open_inventory": "",
+      "subtitles.player_in_inventory": "",
+      "gui.overped.inventory.tooltip_wow_youre_half_machine_cool": "Wow! You\u0027re half machine! Cool. Upgrade and add new slots.",
+      "gui.overped.inventory.tooltip_cold_fusion_is_powerful_it_allo": "Cold fusion is powerful! It allows your body\u0027s cells to regenerate endlessly.",
+      "gui.overped.inventory.tooltip_too_little_space_yes_but_corpe": "Too little space? Yes, but CorPED has you covered! Create a Storage Module and enjoy!",
+      "gui.overped.inventory.tooltip_yes_its_you": "§cYes. It\u0027s you.",
+      "subtitles.player_open_quest": "",
+      "item.overped.clock_parts": "Clock Parts",
+      "item.overped.clock_parts.description_3": "§9OverPED",
+      "item.overped.clock_parts.description_2": "",
+      "item.overped.clock_parts.description_1": "§bShows the current time when held in hand",
+      "item.overped.clock_parts.description_0": "§6Can be used to craft clocks or basic electronics",
+      "item.overped.transistor.description_3": "§9OverPED",
+      "item.overped.transistor.description_2": "",
+      "item.overped.transistor": "Transistor",
+      "item.overped.transistor.description_1": "§bUsing it on a redstone repeater converts it into a comparator and vice versa. Also turns a piston into a sticky piston and back. Consumed on use",
+      "item.overped.transistor.description_0": "§6Can be used to craft more advanced electronics",
+      "item.overped.electronic_calculator": "Electronic Calculator",
+      "item.overped.electronic_calculator.description_0": "§6Can be used to craft VERY advanced electronic circuits",
+      "item.overped.electronic_calculator.description_1": "§bFunctions as a calculator when used",
+      "item.overped.electronic_calculator.description_2": "",
+      "item.overped.electronic_calculator.description_3": "§9OverPED",
+      "item.overped.overidium": "Overidium",
+      "block.overped.overidium_block": "Overidium Block",
+      "item.overped.overidium.description_1": "",
+      "item.overped.overidium.description_2": "§9OverPED",
+      "item.overped.overidium.description_0": "§7If you break a volcanic block with a golden pickaxe, you will get a block of Overidium",
+      "block.overped.volcanic_block": "Volcanic Block",
+      "block.overped.volcanic_block.description_2": "",
+      "block.overped.volcanic_block.description_1": "§6If you break it with a golden pickaxe, it will drop a block of Overidium",
+      "block.overped.volcanic_block.description_0": "§7Open air lava turns into a volcanic block",
+      "block.overped.volcanic_block.description_3": "§9OverPED",
+      "block.overped.overidium_block.description_0": "§7If you break a volcanic block with a golden pickaxe, you will get a block of Overidium",
+      "block.overped.overidium_block.description_2": "§9OverPED",
+      "block.overped.overidium_block.description_1": "",
+      "screen.overped.callcenter.title": "CALL 911",
+      "screen.overped.callcenter.dialing": "Calling CorPED auto-center...",
+      "screen.overped.callcenter.connected": "Connected",
+      "screen.overped.callcenter.you": "You: ",
+      "screen.overped.callcenter.operator": "Operator: ",
+      "screen.overped.callcenter.more": "More questions...",
+      "screen.overped.callcenter.back": "Back",
+      "subtitles.secretultrasuperpuperargcodeforyou": "",
+      "subtitles.killyourself": "",
+      "subtitles.onetwothree": "",
+      "item.overped.printed_circuit_board.description_3": "§9OverPED",
+      "item.overped.printed_circuit_board.description_2": "",
+      "item.overped.printed_circuit_board.description_1": "§bCan be eaten to restore health",
+      "item.overped.printed_circuit_board.description_0": "§6Can be used to create amazing electronic circuits",
+      "item.overped.printed_circuit_board": "Printed Circuit Board",
+      "item.overped.advanced_clock_circuit": "Advanced Clock Circuit",
+      "item.overped.advanced_clock_circuit.description_0": "§6Can be used to craft YOUR electronic!",
+      "item.overped.advanced_clock_circuit.description_1": "§bFunctions as a calculator and clocks when used",
+      "item.overped.advanced_clock_circuit.description_2": "",
+      "item.overped.advanced_clock_circuit.description_3": "§9OverPED",
+      "item.overped.storage_module": "Storage Module",
+      "item.overped.storage_module.description_2": "§9OverPED",
+      "item.overped.storage_module.description_1": "",
+      "item.overped.storage_module.description_0": "§6Insert it into the upgraded storage slot! Now you can use the Pocket Ender Chest",
+      "gui.overped.inventory.tooltip_slot_for_storage_module": "Slot for Storage Module",
+      "subtitles.music_boss_epic": "",
+      "subtitles.music_boss_rock": "",
+      "subtitles.music_boss_speed": "",
+      "subtitles.music_boss_staycalm": "",
+      "subtitles.music_miniboss_doubleside": "",
+      "subtitles.music_orhestra_myholdworld": "",
+      "subtitles.music_ost_credits_itsworldnotmine": "",
+      "subtitles.music_ost_hittheroadjack": "",
+      "subtitles.music_ost_imalonewithphone": "",
+      "subtitles.music_ost_parade": "",
+      "subtitles.music_ost_stuckinthesystem": "",
+      "subtitles.music_theme_bdmine": "",
+      "subtitles.music_theme_tihonanderiston": ""
+    },
+    "ru_ru": {
+      "gui.overped.by.label_by_kuwma_and_neozz": "by Kuwma and Neozz",
+      "gui.overped.by.label_by_kuwma_and_neozz1": "by Kuwma and Neozz",
+      "gui.overped.by.label_ot_kuzmy_i_nieozza": "От Кузьмы и Неозза",
+      "gui.overped.by.label_ot_kuzmy_i_nieozza1": "От Кузьмы и Неозза",
+      "item.overped.broken_clock": "Сломанные часы",
+      "item_group.overped.over_ped": "OverPED",
+      "gamerule.overpedinventory": "Заменить инвентарь?",
+      "gamerule.overpedinventory.description": "Вместо обычного инвентаря будет хардкорный!",
+      "gui.overped.warning.label_these_slots_are_unavailable_for1": "Эти слоты недоступны для хранения",
+      "gui.overped.warning.label_these_ones_are_available": "А вот эти доступны",
+      "gui.overped.warning.label_this_is_a_hardcore_advanced_pla": "Это хардкорный, усложнённый инвентарь игрока",
+      "gui.overped.warning.label_the_overped_custom_inventory_is1": "Включён кастомный инвентарь OverPED",
+      "gui.overped.warning.label_this_is_a_hardcore_advanced_pla1": "Это хардкорный, усложнённый инвентарь игрока",
+      "gui.overped.warning.label_you_can_also_extract_cold_fusion1": "Вы можете выдернуть холодный синтез из себя, вы умрёте навсегда",
+      "gui.overped.warning.label_you_have_access_to_only_9_basic": "Вам доступно всего 9 основных слотов, ни брони, ни верстака",
+      "gui.overped.warning.label_the_slots_you_see_in_the_middle": "Слоты что вы видите по середине нужны для сортировки",
+      "gui.overped.warning.label_warning": "Внимание!",
+      "gui.overped.warning.label_in_this_inventory_you_can_store": "В этом инвентаре вы можете складировать все 33 реликвий чтобы активировать их",
+      "gui.overped.warning.label_if_you_are_not_comfortable_with": "Если вас не устраивают такие сложности - удалите мод OverPED",
+      "gui.overped.warning.button_ok": "ок",
+      "gui.overped.warning.label_the_overped_custom_inventory_is": "Включён кастомный инвентарь OverPED",
+      "gui.overped.warning.label_these_slots_are_unavailable_for": "Эти слоты недоступны для хранения",
+      "gui.overped.warning.label_these_ones_are_available1": "А вот эти доступны",
+      "gui.overped.warning.label_if_you_are_not_comfortable_with1": "Если вас не устраивают такие сложности - удалите мод OverPED",
+      "gui.overped.warning.label_in_this_inventory_you_can_store1": "В этом инвентаре вы можете складировать все 33 реликвий чтобы активировать их",
+      "gui.overped.warning.label_warning1": "Внимание!",
+      "gui.overped.warning.label_you_have_access_to_only_9_basic1": "Вам доступно всего 9 основных слотов, ни брони, ни верстака",
+      "gui.overped.warning.label_the_slots_you_see_in_the_middle1": "Слоты что вы видите по середине нужны для сортировки",
+      "gui.overped.warning.label_you_can_also_extract_cold_fusion": "Вы можете выдернуть холодный синтез из себя, вы умрёте навсегда",
+      "item.overped.kuwand": "Кувэнд",
+      "gui.overped.inventory.label_will_give_you_a_boost": "даст вам какой либо буст",
+      "gui.overped.inventory.label_empty": "\u003c-",
+      "gui.overped.inventory.label_you_immense_power_if1": "дать вам огромную силу,",
+      "gui.overped.inventory.label_this_is_a_wormhole1": "Это червоточина",
+      "gui.overped.inventory.label_will_give_you_a_boost1": "даст вам какой либо буст",
+      "gui.overped.inventory.label_you_fill_it_with_a": "если заполнить её",
+      "gui.overped.inventory.label_you_cant_use_your1": "можете пользоваться",
+      "gui.overped.inventory.label_you_immense_power_if": "дать вам огромную силу,",
+      "gui.overped.inventory.label_you_cant_use_your": "можете пользоваться",
+      "gui.overped.inventory.label_however_it_can_grant": "В тоже время, она может",
+      "gui.overped.inventory.label_full_inventory1": "полным инвентарём",
+      "gui.overped.inventory.label_you_fill_it_with_a1": "если заполнить её",
+      "gui.overped.inventory.label_special_clock1": "специальными часами",
+      "gui.overped.inventory.label_because_of_it1": "Из-за неё вы не",
+      "gui.overped.inventory.label_this_is_a_wormhole": "Это червоточина",
+      "gui.overped.inventory.label_because_of_it": "Из-за неё вы не",
+      "gui.overped.inventory.label_empty1": "\u003c-",
+      "gui.overped.inventory.label_special_clock": "специальными часами",
+      "gui.overped.inventory.label_however_it_can_grant1": "В тоже время, она может",
+      "gui.overped.inventory.label_each_of_the_clocks1": "Каждый из \"часов\"",
+      "gui.overped.inventory.label_full_inventory": "полным инвентарём",
+      "gui.overped.inventory.label_each_of_the_clocks": "Каждый из \"часов\"",
+      "overped.intro.slide2": "Андроиды! Вас переправили в новый мир!",
+      "overped.intro.slide3": "Ваша задача - колонизировать это место",
+      "overped.intro.slide4": "Мир, в который вы вошли, пронумерован как \"OverPED2\"",
+      "overped.intro.slide5": "Тысячи опасностей встанут у вас на пути",
+      "overped.intro.slide6": "Монстры здесь могут ломать блоки, и причём намеренно",
+      "overped.intro.slide7": "Не волнуйтесь! Мы сделали вас бессмертными!",
+      "overped.intro.slide8": "Вашим питомцам и вам не о чем беспокоиться",
+      "overped.intro.slide9": "Холодный синтез что мы внедрили даёт вам вечную жизнь",
+      "overped.intro.slide10": "Разумной жизни здесь не обнаружено, не ищите",
+      "overped.intro.slide11": "Здесь по нашим данным произошел каждый мыслимый апокалипсис",
+      "overped.intro.slide12": "Мы гордимся вами, симбиоты машины и человека!",
+      "overped.intro.slide13": "Увидимся, когда увидимся!",
+      "overped.intro.play_every_time": "Воспроизводить интро каждый раз при входе в игру?",
+      "overped.intro.dont_show_again": "Больше не показывать",
+      "overped.intro.yes": "Да",
+      "overped.intro.no": "Нет",
+      "overped.intro.hold_space_to_skip": "Зажмите пробел чтобы пропустить",
+      "item.overped.alarm_clock": "Будильник",
+      "item.overped.alarm_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.alarm_clock.description_3": "",
+      "item.overped.alarm_clock.description_5": "§9OverPED",
+      "item.overped.alarm_clock.description_0": "§bРеликвия",
+      "item.overped.alarm_clock.description_2": "§5Сделай 100 действий: Убить враждебного моба (но только в обычном мире и днём)",
+      "item.overped.alarm_clock.description_1": "§dДаёт вам скорость днём, предотвращает урон меньше 2 единиц днём",
+      "item.overped.old_clock.description_5": "§9OverPED",
+      "item.overped.old_clock": "Старые часы",
+      "item.overped.old_clock.description_2": "§5Сделай 100 действий: повысить уровень опыта на 1",
+      "item.overped.old_clock.description_1": "§d+25% опыта, лечение за счёт опыта (1 уровень опыта \u003d 1 единица)",
+      "item.overped.old_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.old_clock.description_3": "",
+      "item.overped.old_clock.description_0": "§bРеликвия",
+      "item.overped.hourglass": "Песочные часы",
+      "item.overped.hourglass.description_5": "§9OverPED",
+      "item.overped.hourglass.description_3": "",
+      "item.overped.hourglass.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.hourglass.description_1": "§dДлительность эффектов увеличена в 2 раза, не зависимо негативных или нет",
+      "item.overped.hourglass.description_2": "§5Сделай 100 действий: выпить зелье",
+      "item.overped.hourglass.description_0": "§bРеликвия",
+      "item.overped.childhood_clock.description_0": "§bРеликвия",
+      "item.overped.childhood_clock.description_1": "§dГолод тратится медленнее, периодические случайные положительные эффекты",
+      "item.overped.childhood_clock.description_2": "§5Сделай 100 действий: покормить любое животное",
+      "item.overped.childhood_clock.description_3": "",
+      "item.overped.childhood_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.childhood_clock.description_5": "§9OverPED",
+      "item.overped.childhood_clock": "Часы детства",
+      "item.overped.glass_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.glass_clock.description_5": "§9OverPED",
+      "item.overped.glass_clock": "Стеклянные часы",
+      "item.overped.glass_clock.description_2": "§5Сделай 100 действий: скрафтить вручную стеклянный блок",
+      "item.overped.glass_clock.description_3": "",
+      "item.overped.glass_clock.description_0": "§bРеликвия",
+      "item.overped.glass_clock.description_1": "§dВозможность видеть сквозь стекло",
+      "item.overped.residence_clock.description_0": "§bРеликвия",
+      "item.overped.residence_clock.description_1": "§dКогда вы на блоке меди это даёт вам силу 5 и сопротивление урону 3",
+      "item.overped.residence_clock.description_2": "§5Сделай 100 действий: скрафтить медный блок",
+      "item.overped.residence_clock.description_3": "",
+      "item.overped.residence_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.residence_clock.description_5": "§9OverPED",
+      "item.overped.residence_clock": "Резидентские часы",
+      "item.overped.fall_clock": "Упавшие часы",
+      "item.overped.fall_clock.description_0": "§bРеликвия",
+      "item.overped.fall_clock.description_5": "§9OverPED",
+      "item.overped.fall_clock.description_1": "§dРегенерация, медленное восстановление здоровья",
+      "item.overped.fall_clock.description_2": "§5Сделай 100 действий: поспать в кровати",
+      "item.overped.fall_clock.description_3": "",
+      "item.overped.fall_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.sundial.description_0": "§bРеликвия",
+      "item.overped.sundial.description_1": "§dСила и регенерация днём",
+      "item.overped.sundial.description_2": "§5Сделай 500 действий: прожить день",
+      "item.overped.sundial": "Солнечные часы",
+      "item.overped.sundial.description_3": "",
+      "item.overped.sundial.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.sundial.description_5": "§9OverPED",
+      "item.overped.chess_clock.description_1": "§dБыстрее перезарядка атак, +10% шанс критического удара",
+      "item.overped.chess_clock.description_0": "§bРеликвия",
+      "item.overped.chess_clock.description_3": "",
+      "item.overped.chess_clock": "Шахматные часы",
+      "item.overped.chess_clock.description_2": "§5Сделай 100 действий: убить моба без получения от него ни единицы урона",
+      "item.overped.chess_clock.description_5": "§9OverPED",
+      "item.overped.chess_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.dont_forget_clock.description_0": "§bРеликвия",
+      "item.overped.dont_forget_clock.description_2": "§5Сделай 100 действий: убейте скелета",
+      "item.overped.dont_forget_clock.description_1": "§dТолько для больших шишек",
+      "item.overped.dont_forget_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.dont_forget_clock": "Не забудь Часы",
+      "item.overped.dont_forget_clock.description_3": "",
+      "item.overped.dont_forget_clock.description_5": "§9OverPED",
+      "item.overped.wristwatch.description_5": "§9OverPED",
+      "item.overped.wristwatch.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.wristwatch.description_3": "",
+      "item.overped.wristwatch": "Наручные часы",
+      "item.overped.wristwatch.description_2": "§5Сделай 1 000 действий: бегать",
+      "item.overped.wristwatch.description_1": "§dПостоянная скорость I, ускоренное использование предметов",
+      "item.overped.wristwatch.description_0": "§bРеликвия",
+      "item.overped.paper_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.paper_clock.description_5": "§9OverPED",
+      "item.overped.paper_clock-": "Бумажные часы",
+      "item.overped.paper_clock.description_2": "§5Сделай 100 действий: подписать 1 письменную книгу",
+      "item.overped.paper_clock.description_3": "",
+      "item.overped.paper_clock.description_0": "§bРеликвия",
+      "item.overped.paper_clock.description_1": "§dОгромный бонус к получаемому опыту",
+      "item.overped.stopwatch.description_1": "§d+20% скорость атаки и ускорение добычи блоков",
+      "item.overped.stopwatch.description_0": "§bРеликвия",
+      "item.overped.stopwatch.description_3": "",
+      "item.overped.stopwatch.description_2": "§5Сделай 1 000 действий: сломать блок",
+      "item.overped.stopwatch": "Секундомер",
+      "item.overped.stopwatch.description_5": "§9OverPED",
+      "item.overped.stopwatch.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.meter.description_5": "§9OverPED",
+      "item.overped.meter.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.meter.description_3": "",
+      "item.overped.meter.description_2": "§5Сделай 100 действий: убить враждебного моба",
+      "item.overped.meter": "Измеритель",
+      "item.overped.meter.description_1": "§dЕсли вы присядите в tittle будет показано сколько враждебных мобов вы убили",
+      "item.overped.meter.description_0": "§bРеликвия",
+      "item.overped.holographic_clock": "Голографические часы",
+      "item.overped.holographic_clock.description_0": "§bРеликвия",
+      "item.overped.holographic_clock.description_1": "§dПодсвечивает выпавшие предметы в радиусе 30 блоков",
+      "item.overped.holographic_clock.description_2": "§5Сделай 1 000 действий: подобрать предмет(любой)",
+      "item.overped.holographic_clock.description_3": "",
+      "item.overped.holographic_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.holographic_clock.description_5": "§9OverPED",
+      "item.overped.ok_clock.description_4": "§9OverPED",
+      "item.overped.ok_clock.description_3": "",
+      "item.overped.ok_clock.description_2": "§5Сделай 1 000 действий: Напиши в чате \"ок\"(рус.) или \"Ok\"(англ)",
+      "item.overped.ok_clock.description_1": "§dОк.",
+      "item.overped.ok_clock.description_0": "§bРеликвия",
+      "item.overped.ok_clock": "ОК Часы",
+      "item.overped.compass_clock.description_5": "§9OverPED",
+      "item.overped.compass_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.compass_clock.description_3": "",
+      "item.overped.compass_clock": "Компас часы",
+      "item.overped.compass_clock.description_2": "§5Сделай 1 000 действий: Ударьте враждебного моба",
+      "item.overped.compass_clock.description_1": "§dЕсли вы присядите над инвентарём быстро покажет координаты ближайшего враждебного моба",
+      "item.overped.compass_clock.description_0": "§bРеликвия",
+      "item.overped.totem_clock.description_2": "§5Сделай 100 действий: Поторговать с жителем",
+      "item.overped.totem_clock.description_1": "§dЕсли вы получаете урон вы получите регенерацию 2",
+      "item.overped.totem_clock.description_0": "§bРеликвия",
+      "item.overped.totem_clock": "Тотемные часы",
+      "item.overped.totem_clock.description_5": "§9OverPED",
+      "item.overped.totem_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.totem_clock.description_3": "",
+      "item.overped.demonic_clock.description_5": "§9OverPED",
+      "item.overped.demonic_clock.description_3": "",
+      "item.overped.demonic_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.demonic_clock.description_1": "§dИммунитет к огню и лаве",
+      "item.overped.demonic_clock.description_2": "§5Сделай 100 действий: убить ифрита",
+      "item.overped.demonic_clock": "Демонические часы",
+      "item.overped.demonic_clock.description_0": "§bРеликвия",
+      "item.overped.crane_scales.description_5": "§9OverPED",
+      "item.overped.crane_scales.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.crane_scales": "Крановые весы",
+      "item.overped.crane_scales.description_3": "",
+      "item.overped.crane_scales.description_2": "§5Сделай 100 действий: поставьте вагонетку",
+      "item.overped.crane_scales.description_1": "§dПолное сопротивление отбрасыванию",
+      "item.overped.crane_scales.description_0": "§bРеликвия",
+      "item.overped.sensor.description_0": "§bРеликвия",
+      "item.overped.sensor": "Сенсор",
+      "item.overped.sensor.description_5": "§9OverPED",
+      "item.overped.sensor.description_3": "",
+      "item.overped.sensor.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.sensor.description_1": "§dВ радиусе 20 блоков враждебные мобы подсвечиваются",
+      "item.overped.sensor.description_2": "§5Сделай 100 действий: получите эффект свечения",
+      "item.overped.digital_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.digital_clock.description_5": "§9OverPED",
+      "item.overped.digital_clock.description_0": "§bРеликвия",
+      "item.overped.digital_clock.description_1": "§dДаёт спешку и ночное зрение если держать в руке редстоун факел",
+      "item.overped.digital_clock": "Цифровые часы",
+      "item.overped.digital_clock.description_2": "§5Сделай 1 000 действий: поставить редстоун",
+      "item.overped.digital_clock.description_3": "",
+      "item.overped.ship_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.ship_clock.description_5": "§9OverPED",
+      "item.overped.ship_clock.description_2": "§5Чтобы получить: Сломайте 1 000 лодок",
+      "item.overped.ship_clock.description_3": "",
+      "item.overped.ship_clock": "Корабельные часы",
+      "item.overped.ship_clock.description_0": "§bРеликвия",
+      "item.overped.ship_clock.description_1": "§dУскоряет лодки вокруг вас, постоянно эффект везения",
+      "item.overped.anemometer.description_2": "§5Сделай 1 000 действий: падай в свободном падений",
+      "item.overped.anemometer.description_3": "",
+      "item.overped.anemometer.description_0": "§bРеликвия",
+      "item.overped.anemometer.description_1": "§dСнижает урон от падения и даёт регенерацию",
+      "item.overped.anemometer": "Анемометр",
+      "item.overped.anemometer.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.anemometer.description_5": "§9OverPED",
+      "item.overped.attitude_indicator.description_5": "§9OverPED",
+      "item.overped.attitude_indicator.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.attitude_indicator.description_3": "",
+      "item.overped.attitude_indicator.description_2": "§5Сделай 100 действий: падать на блок 100 раз",
+      "item.overped.attitude_indicator.description_1": "§dОтсутствие тошноты, никакого урона от падения",
+      "item.overped.attitude_indicator.description_0": "§bРеликвия",
+      "item.overped.attitude_indicator": "Авиагоризонт",
+      "item.overped.wall_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.wall_clock.description_5": "§9OverPED",
+      "item.overped.wall_clock.description_2": "§5Сделай 100 действий: успешно отбить рейд на деревню (каждый отброшенный рейд - действие)",
+      "item.overped.wall_clock.description_3": "",
+      "item.overped.wall_clock.description_0": "§bРеликвия",
+      "item.overped.wall_clock.description_1": "§dНаносит враждебным сущностям урон в радиусе 5 блоков от вас",
+      "item.overped.wall_clock": "Настенные часы",
+      "item.overped.its_time_to_have_some_clock.description_0": "§bРеликвия",
+      "item.overped.its_time_to_have_some_clock": "It\u0027s time to have some часы",
+      "item.overped.its_time_to_have_some_clock.description_1": "§dПериодически даёт случайные сильные положительные эффекты",
+      "item.overped.its_time_to_have_some_clock.description_2": "§5Сделай 100 действий: жить игровой день (каждый день - действие)",
+      "item.overped.its_time_to_have_some_clock.description_3": "",
+      "item.overped.its_time_to_have_some_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.its_time_to_have_some_clock.description_5": "§9OverPED",
+      "item.overped.clock_of_seven_curses.description_2": "§dСемеро проклятий падут на того, кто посмеет завладеть им:",
+      "item.overped.clock_of_seven_curses.description_19": "§9OverPED",
+      "item.overped.clock_of_seven_curses.description_1": "",
+      "item.overped.clock_of_seven_curses.description_18": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.clock_of_seven_curses.description_4": "§dНейтральные существа станут агрессивными по отношению к вам",
+      "item.overped.clock_of_seven_curses": "Часы семи проклятий",
+      "item.overped.clock_of_seven_curses.description_3": "§dЛюбой получаемый вами урон будет увеличен вдвое",
+      "item.overped.clock_of_seven_curses.description_15": "",
+      "item.overped.clock_of_seven_curses.description_14": "§6Вы начнёте получать уникальную добычу с некоторых существ",
+      "item.overped.clock_of_seven_curses.description_0": "§bРеликвия",
+      "item.overped.clock_of_seven_curses.description_17": "",
+      "item.overped.clock_of_seven_curses.description_16": "§5Сделай: получить все эффекты в игре 1 раз",
+      "item.overped.clock_of_seven_curses.description_11": "§6+1§d к уровню добычи",
+      "item.overped.clock_of_seven_curses.description_10": "§dCемеро благословений будут ниспосланы на того, кто выстоит:",
+      "item.overped.clock_of_seven_curses.description_13": "§6+300%§d к получаемому опыту",
+      "item.overped.clock_of_seven_curses.description_12": "§6+1§d к уровню зачарования удачи",
+      "item.overped.clock_of_seven_curses.description_9": "",
+      "item.overped.clock_of_seven_curses.description_6": "§dЧудовища станут получать на §650%§d меньше урона от вас",
+      "item.overped.clock_of_seven_curses.description_5": "§dБроня станет на §630%§d менее эффективна",
+      "item.overped.clock_of_seven_curses.description_8": "§dВас начнёт мучить ужасная бессоница",
+      "item.overped.clock_of_seven_curses.description_7": "§dОднажды попав в пламя, вы не погаснете без помощи воды",
+      "item.overped.aqua_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.aqua_clock.description_5": "§9OverPED",
+      "item.overped.aqua_clock": "Аквачасы",
+      "item.overped.aqua_clock.description_2": "§5Сделай 100 действий: победить подводного стража",
+      "item.overped.aqua_clock.description_3": "",
+      "item.overped.aqua_clock.description_0": "§bРеликвия",
+      "item.overped.aqua_clock.description_1": "§dПодводное дыхание, ночное зрение под водой, ускоренное плавание",
+      "item.overped.sun_on_a_stick_with_clock": "Солнце на палочке с часами",
+      "item.overped.sun_on_a_stick_with_clock.description_5": "§9OverPED",
+      "item.overped.sun_on_a_stick_with_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.sun_on_a_stick_with_clock.description_3": "",
+      "item.overped.sun_on_a_stick_with_clock.description_2": "§5Сделай 100 действий: убить Визера 100 раз",
+      "item.overped.sun_on_a_stick_with_clock.description_1": "§dСветовая аура, дополнительный огненный урон по врагам",
+      "item.overped.sun_on_a_stick_with_clock.description_0": "§bРеликвия",
+      "item.overped.angel_clock.description_5": "§9OverPED",
+      "item.overped.angel_clock.description_3": "",
+      "item.overped.angel_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.angel_clock": "Ангельские часы",
+      "item.overped.angel_clock.description_1": "§dПостоянная регенерация и снижение агрессии мобов",
+      "item.overped.angel_clock.description_2": "§5Сделай 100 действий: восстановить себе суммарно 100 единиц здоровья ",
+      "item.overped.angel_clock.description_0": "§bРеликвия",
+      "item.overped.radio.description_3": "",
+      "item.overped.radio.description_2": "§5Сделай: посетить каждый биом",
+      "item.overped.radio": "Радио",
+      "item.overped.radio.description_1": "§dОслабляет мобов в 12 блоках каждые 5 сек; при приседании раз в 10 мин даёт координаты всех игроков (или спавн если одиночная игра)",
+      "item.overped.radio.description_0": "§bРеликвия",
+      "item.overped.radio.description_5": "§9OverPED",
+      "item.overped.radio.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.scroll_clock.description_5": "§cВнимание если умереть в пустоте вы потеряете не только эти, НО И ВСЕ ЧАСЫ!",
+      "item.overped.scroll_clock": "Свиток Часы",
+      "item.overped.scroll_clock.description_6": "§9OverPED",
+      "item.overped.scroll_clock.description_3": "",
+      "item.overped.scroll_clock.description_4": "§7Поместите в слоты инвентаря для активации способностей реликвий",
+      "item.overped.scroll_clock.description_1": "§dУбирает урон от падения в пустоте, временная иммунность к негативным эффектам",
+      "item.overped.scroll_clock.description_2": "§5Сделай 100 действий: получить урон в пустоте в 100 единиц ",
+      "item.overped.scroll_clock.description_0": "§bРеликвия",
+      "subtitles.player_close_inventory": "",
+      "subtitles.player_open_inventory": "",
+      "subtitles.player_in_inventory": "",
+      "gui.overped.inventory.tooltip_wow_youre_half_machine_cool": "Ух ты! Ты наполовину машина! Круто. Модернизируй и добавь новые слоты.",
+      "gui.overped.inventory.tooltip_cold_fusion_is_powerful_it_allo": "Холодный синтез - мощная штука! Благодаря ней клетки вашего тела регенерируют бесконечно",
+      "gui.overped.inventory.tooltip_too_little_space_yes_but_corpe": "Слишком мало места? Да, но CorPED и это предусмотрело! Сделайте Модуль хранилища и пользуйтесь!",
+      "gui.overped.inventory.tooltip_yes_its_you": "§cДа. Это ты.",
+      "subtitles.player_open_quest": "",
+      "item.overped.clock_parts": "Части часов",
+      "item.overped.clock_parts.description_3": "§9OverPED",
+      "item.overped.clock_parts.description_2": "",
+      "item.overped.clock_parts.description_1": "§bКогда в руке: показывают текущее время",
+      "item.overped.clock_parts.description_0": "§6Из них можно создать часы или базовую электронику",
+      "item.overped.transistor.description_3": "§9OverPED",
+      "item.overped.transistor.description_2": "",
+      "item.overped.transistor": "Транзистор",
+      "item.overped.transistor.description_1": "§bПри использовании на редстоун повторителе превращает его в компаратор и наоборот. Также делает поршень липким и обратно. При этом расходуется",
+      "item.overped.transistor.description_0": "§6Можно использовать для крафта более продвинутой электроники",
+      "item.overped.electronic_calculator": "Электронный вычислитель (калькулятор)",
+      "item.overped.electronic_calculator.description_0": "§6Можно использовать для крафта ОЧЕНЬ продвинутых электросхем",
+      "item.overped.electronic_calculator.description_1": "§bПри использовании работает как калькулятор",
+      "item.overped.electronic_calculator.description_2": "",
+      "item.overped.electronic_calculator.description_3": "§9OverPED",
+      "item.overped.overidium": "Оверидиум",
+      "block.overped.overidium_block": "Оверидиумный блок",
+      "item.overped.overidium.description_1": "",
+      "item.overped.overidium.description_2": "§9OverPED",
+      "item.overped.overidium.description_0": "§7Если сломать Вулканический блок золотой киркой выпадет блок Оверидиума",
+      "block.overped.volcanic_block": "Вулканический блок",
+      "block.overped.volcanic_block.description_2": "",
+      "block.overped.volcanic_block.description_1": "§6Если сломать золотой киркой выпадет блок Оверидиума",
+      "block.overped.volcanic_block.description_0": "§7Лава под открытым небом превращается в Вулканический блок",
+      "block.overped.volcanic_block.description_3": "§9OverPED",
+      "block.overped.overidium_block.description_0": "§7Если сломать Вулканический блок золотой киркой выпадет блок Оверидиума",
+      "block.overped.overidium_block.description_2": "§9OverPED",
+      "block.overped.overidium_block.description_1": "",
+      "screen.overped.callcenter.title": "ЗВОНОК В 911",
+      "screen.overped.callcenter.dialing": "Вызов CorPED авто-поддержки...",
+      "screen.overped.callcenter.connected": "Соединение установлено",
+      "screen.overped.callcenter.you": "Вы: ",
+      "screen.overped.callcenter.operator": "Оператор",
+      "screen.overped.callcenter.more": "Ещё вопросы...",
+      "screen.overped.callcenter.back": "Назад",
+      "subtitles.secretultrasuperpuperargcodeforyou": "",
+      "subtitles.killyourself": "",
+      "subtitles.onetwothree": "",
+      "item.overped.printed_circuit_board.description_3": "§9OverPED",
+      "item.overped.printed_circuit_board.description_2": "",
+      "item.overped.printed_circuit_board.description_1": "§bМожно съесть для восстановления здоровья",
+      "item.overped.printed_circuit_board.description_0": "§6Может использоваться для создания удивительных электронных схем",
+      "item.overped.printed_circuit_board": "Печатная плата",
+      "item.overped.advanced_clock_circuit": "Продвинутая часовая электронная вычислительная и синхронизиционная машина автоматизаций исчислений",
+      "item.overped.advanced_clock_circuit.description_0": "§6Можно использовать для создания ВАШЕЙ электроники!",
+      "item.overped.advanced_clock_circuit.description_1": "§bФункционирует как калькулятор и часы при использовании",
+      "item.overped.advanced_clock_circuit.description_2": "",
+      "item.overped.advanced_clock_circuit.description_3": "§9OverPED",
+      "item.overped.storage_module": "Модуль хранилища",
+      "item.overped.storage_module.description_2": "§9OverPED",
+      "item.overped.storage_module.description_1": "",
+      "item.overped.storage_module.description_0": "§6Вставьте его в улучшенный слот для хранения! Теперь вы можете использовать карманный эндер сундук",
+      "gui.overped.inventory.tooltip_slot_for_storage_module": "Слот для Модуля хранилища",
+      "subtitles.music_boss_epic": "",
+      "subtitles.music_boss_rock": "",
+      "subtitles.music_boss_speed": "",
+      "subtitles.music_boss_staycalm": "",
+      "subtitles.music_miniboss_doubleside": "",
+      "subtitles.music_orhestra_myholdworld": "",
+      "subtitles.music_ost_credits_itsworldnotmine": "",
+      "subtitles.music_ost_hittheroadjack": "",
+      "subtitles.music_ost_imalonewithphone": "",
+      "subtitles.music_ost_parade": "",
+      "subtitles.music_ost_stuckinthesystem": "",
+      "subtitles.music_theme_bdmine": "",
+      "subtitles.music_theme_tihonanderiston": ""
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/deskped/overped/init/OverpedModGameRules.java",
+      "src/main/java/deskped/overped/network/MenuStateUpdateMessage.java",
+      "src/main/java/deskped/overped/init/OverpedModMenus.java",
+      "src/main/java/deskped/overped/init/OverpedModScreens.java",
+      "src/main/java/deskped/overped/init/OverpedModBlocks.java",
+      "src/main/java/deskped/overped/init/OverpedModItems.java",
+      "src/main/java/deskped/overped/init/OverpedModTabs.java",
+      "src/main/java/deskped/overped/network/OverpedModVariables.java",
+      "src/main/resources/assets/overped/sounds.json",
+      "src/main/java/deskped/overped/init/OverpedModSounds.java",
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/java/deskped/overped/OverpedMod.java",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Clocks",
+        "children": []
+      },
+      {
+        "name": "FIles",
+        "children": []
+      },
+      {
+        "name": "items",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "overped",
+    "modName": "OverPED",
+    "version": "0",
+    "author": "Kuwma, Neozz",
+    "websiteURL": "https://deskped.fun",
+    "license": "Mozilla Public License 2.0",
+    "serverSideOnly": false,
+    "modPicture": "overped_icon",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Kuwma, Neozz",
+    "modElementsPackage": "deskped.overped"
+  },
+  "mcreatorVersion": 202500345720
+}
